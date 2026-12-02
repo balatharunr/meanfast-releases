@@ -1,0 +1,19 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: { label: MeanFast version, description: "Settings, then About (for example 1.0.0)" }
+    validations: { required: true }
+  - type: input
+    id: windows
+    attributes: { label: Windows version, placeholder: "Windows 11 23H2, 64-bit" }
+    validations: { required: true }
+  - type: input
+    id: app
+    attributes: { label: The app you were reading in, placeholder: "Chrome, Word, Notepad, ..." }
+  - type: textarea
+    id: steps
+    attributes: { label: What happened, description: "What you did, what you expected, what you saw instead. Screenshots help." }
+    validations: { required: true }
