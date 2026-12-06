@@ -71,7 +71,7 @@ It works in most apps where you can select text. A few (some games, windows runn
 
 ## Pricing and license
 
-One-time purchase, **no subscription**. **$12**, or **$6 (50% off) for the first 50 buyers**, plus tax where it applies.
+One-time purchase, **no subscription**. **$12**, or **$6 (50% off) for the first 20 buyers**, plus tax where it applies.
 One license key works on up to **3 PCs** at once and includes **all updates of version 1.x**.
 Try the real interface first in the **live demo**; purchases are final once a key is issued, apart from the cases in the refund policy.
 
