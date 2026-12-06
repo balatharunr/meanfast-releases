@@ -1,6 +1,6 @@
 # Security
 
-If you find a security problem in MeanFast (the installer, the update mechanism, the license check), please **do not open a public issue**.
+If you find a security problem in MeanFast (the installer, the update mechanism, the activation check), please **do not open a public issue**.
 Use GitHub's private reporting: **Security, then "Report a vulnerability"** on this repository. Include the version, what you found and
 how to reproduce it. You will get an answer within a few days.
 

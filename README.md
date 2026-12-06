@@ -16,7 +16,7 @@ An instant, offline dictionary popup for Windows that opens right next to the wo
 
 
 
-**[Website](https://meanfast.in)** · **[Try the live demo](https://meanfast.in/#try)** · **[Pricing](https://meanfast.in/#buy)** · **[Download](https://github.com/balatharunr/meanfast-releases/releases/latest)** · **[Support](https://meanfast.in/support)**
+**[Website](https://meanfast.in)** · **[Try the live demo](https://meanfast.in/#try)** · **[Download](https://github.com/balatharunr/meanfast-releases/releases/latest)** · **[Support](https://meanfast.in/support)**
 
 
 
@@ -66,31 +66,22 @@ It works in most apps where you can select text. A few (some games, windows runn
 
 - The dictionary is **bundled in the app and works offline**. The text you select is looked up on your PC and **never sent anywhere**.
 - **No account, no analytics, no telemetry.** History and settings are stored locally.
-- The app goes online only to **check your license** (it sends the license key and your PC's name to the payment provider's license service) and to **check for updates** (a small file from GitHub). The "Search Google" and "Translate" buttons open your browser, only when you click them.
+- The app goes online only to **check its activation** and to **check for updates** (a small file from GitHub). The "Search Google" and "Translate" buttons open your browser, only when you click them.
 - MeanFast briefly copies your selection through the clipboard to read it, then puts your previous clipboard back.
 
-## Pricing and license
-
-One-time purchase, **no subscription**. **$12**, or **$6 (50% off) for the first 20 buyers**, plus tax where it applies.
-One license key works on up to **3 PCs** at once and includes **all updates of version 1.x**.
-Try the real interface first in the **live demo**; purchases are final once a key is issued, apart from the cases in the refund policy.
-
-**[Buy MeanFast](https://meanfast.in/#buy)**
+- Full details: **[privacy policy](https://meanfast.in/privacy)**.
 
 
 ## Install
 
-1. Buy a license: you receive a key by email and on the thank-you page.
-2. Download `meanfast-setup.exe` from the **[latest release](https://github.com/balatharunr/meanfast-releases/releases/latest)** (Windows 10 or 11, 64-bit). It installs for your user account, no administrator rights needed.
-3. Windows may say **"unknown publisher"**: MeanFast is a new app and does not have a paid code-signing certificate yet. Click **More info**, then **Run anyway**. You can compare the file's SHA-256 with the one in the release notes.
-4. Open MeanFast. The first time it asks for your key: paste it and press **Activate**. Closing the window keeps it running in the tray. Select a word anywhere and press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>.
-
-The installer is the same for everybody and does nothing without a license key. To move a license to a new PC, deactivate it on the old one first (Settings, then License).
+1. Download `meanfast-setup.exe` from the **[latest release](https://github.com/balatharunr/meanfast-releases/releases/latest)** (Windows 10 or 11, 64-bit). It installs for your user account, no administrator rights needed.
+2. Windows may say **"unknown publisher"**: MeanFast is a new app and is not code-signed yet. Click **More info**, then **Run anyway**. You can compare the file's SHA-256 with the one in the release notes.
+3. Open MeanFast and follow the first screen. Closing the window keeps it running in the tray. Select a word anywhere and press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>.
 
 ## FAQ
 
 **Which apps does it work in?** Most apps where you can select text. Windows running as administrator, some games and remote-desktop windows block it.<br />
-**Does it need internet?** Only for license checks and updates. Looking things up is fully offline.<br />
+**Does it need internet?** Only to check its activation and for updates. Looking things up is fully offline.<br />
 **Mac?** Not yet. If you want it, say so in [an issue](https://github.com/balatharunr/meanfast-releases/issues/new/choose).<br />
 **Something is broken.** [Open an issue](https://github.com/balatharunr/meanfast-releases/issues/new/choose) with your Windows version and the steps to reproduce it.
 
