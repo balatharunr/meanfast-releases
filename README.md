@@ -7,18 +7,19 @@
 **Select a word. Press a hotkey. Get the meaning.**<br />
 An instant, offline dictionary popup for Windows that opens right next to the word you are reading.
 
-[![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-4259fb?logo=windows&logoColor=white)](#install)
-[![Works offline](https://img.shields.io/badge/works-offline-6030f0)](#privacy)
-[![No AI, no account](https://img.shields.io/badge/no%20AI-no%20account-111827)](#privacy)
+[![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-ba1510?logo=windows&logoColor=white)](#install)
+[![Works offline](https://img.shields.io/badge/works-offline-1f1a14)](#privacy)
+[![No account](https://img.shields.io/badge/no-account-5a5143)](#privacy)
+
+[![Latest release](https://img.shields.io/github/v/release/balatharunr/meanfast-releases?label=version&color=ba1510)](https://github.com/balatharunr/meanfast-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/balatharunr/meanfast-releases/total?color=1f1a14)](https://github.com/balatharunr/meanfast-releases/releases)
 
 
 
-
-**[Download](https://github.com/balatharunr/meanfast-releases/releases/latest)** · **[Report a problem](https://github.com/balatharunr/meanfast-releases/issues/new/choose)**
-
+**[Website](https://meanfast.in)** · **[Try the live demo](https://meanfast.in/#try)** · **[Pricing](https://meanfast.in/#buy)** · **[Download](https://github.com/balatharunr/meanfast-releases/releases/latest)** · **[Support](https://meanfast.in/support)**
 
 
-> **Launching soon.** MeanFast is finishing its first public release. Click **Watch**, then **Custom**, then **Releases** on this page to be notified the moment it is out.
+
 
 
 <img src="assets/hero.gif" width="760" alt="A word is selected in an article, the hotkey is pressed, and the MeanFast popup opens next to it with the meaning, synonyms and examples." />
@@ -58,6 +59,8 @@ It works in most apps where you can select text. A few (some games, windows runn
 - **Fast and small:** about a 12 MB installer; a hotkey press opens the popup without leaving your app.
 - **Updates itself** from inside the app.
 
+- Try the real interface in your browser, no install: **[live demo](https://meanfast.in/#try)**.
+
 
 ## Privacy
 
@@ -68,9 +71,11 @@ It works in most apps where you can select text. A few (some games, windows runn
 
 ## Pricing and license
 
-One-time purchase, **no subscription**. **$12**, or **$5 with the code `EARLY50` for the first 50 buyers**.
+One-time purchase, **no subscription**. **$12**, or **$6 (50% off) for the first 50 buyers**, plus tax where it applies.
 One license key works on up to **3 PCs** at once and includes **all updates of version 1.x**.
-There is a **14-day money-back guarantee**, no questions asked.
+Try the real interface first in the **live demo**; purchases are final once a key is issued, apart from the cases in the refund policy.
+
+**[Buy MeanFast](https://meanfast.in/#buy)**
 
 
 ## Install
@@ -78,7 +83,7 @@ There is a **14-day money-back guarantee**, no questions asked.
 1. Buy a license: you receive a key by email and on the thank-you page.
 2. Download `meanfast-setup.exe` from the **[latest release](https://github.com/balatharunr/meanfast-releases/releases/latest)** (Windows 10 or 11, 64-bit). It installs for your user account, no administrator rights needed.
 3. Windows may say **"unknown publisher"**: MeanFast is a new app and does not have a paid code-signing certificate yet. Click **More info**, then **Run anyway**. You can compare the file's SHA-256 with the one in the release notes.
-4. Open MeanFast (it lives in the tray). The first launch asks for your key: paste it and press **Activate**. Select a word anywhere and press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>.
+4. Open MeanFast. The first time it asks for your key: paste it and press **Activate**. Closing the window keeps it running in the tray. Select a word anywhere and press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>.
 
 The installer is the same for everybody and does nothing without a license key. To move a license to a new PC, deactivate it on the old one first (Settings, then License).
 
@@ -96,7 +101,7 @@ macOS version · a code-signed installer (removes the "unknown publisher" warnin
 ## Support
 
 [Open an issue](https://github.com/balatharunr/meanfast-releases/issues/new/choose)
-.
+, or write to support@meanfast.in.
 Security problems: see [SECURITY.md](SECURITY.md).
 
 ## Credits
